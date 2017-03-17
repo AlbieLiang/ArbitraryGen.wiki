@@ -6,6 +6,7 @@ AG目前对Java代码生成支持比较完善，AG目前可以在Android Studio�
 
 
 ## 使用
+[如何在项目中引入ArbitraryGen](https://albieliang.github.io/)
 
 ## 扩展
 
