@@ -14,4 +14,21 @@ AG目前对Java代码生成支持比较完善，AG目前可以在Android Studio�
 
 ## 扩展
 
+* [自定义数据源格式Parser和Converter](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%95%B0%E6%8D%AE%E6%BA%90%E6%A0%BC%E5%BC%8FParser%E5%92%8CConverter)
+* [自定义TemplateWrapper](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89TemplateWrapper)
+* [自定义AGAnnotationProcessor](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89AGAnnotationProcessor)
+* [自定义ArbitraryGenProcessor](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ArbitraryGenProcessor)
+* [自定义ArbitraryGenEngine](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ArbitraryGenEngine)
+
+
 ## 联系
+
+微信（WeChat）: albieliang
+
+QQ : 857339794
+
+E-MAIL : [albieliang@gmail.com](mailto:albieliang@gmail.com)
+
+公众号 : 素艺之说（sui-talk）
+
+![biz_qrcode](https://albieliang.github.io/assets/images/profile/biz_qrcode.jpg)
