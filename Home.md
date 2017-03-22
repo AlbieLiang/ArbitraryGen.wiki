@@ -2,7 +2,7 @@
 
 ## 关于
 ArbitraryGen（简称AG）是一个用于快速生成代码的工具。AG提供了丰富的扩展接口，可以满足各种场景的代码生成需求。
-AG目前对Java代码生成支持比较完善，AG目前可以在Android Studio开发的或使用Gradle编译的项目中使用。
+AG目前对Java代码生成支持比较完善，AG目前可以在Android Studio开发（使用Gradle编译）的项目中使用，同时也支持在Eclipse项目（使用ant编译）中使用。
 
 
 ## 使用
@@ -24,7 +24,7 @@ AG目前对Java代码生成支持比较完善，AG目前可以在Android Studio�
 
 ## 联系
 
-微信（WeChat）: albieliang
+微信: albieliang
 
 QQ : 857339794
 
