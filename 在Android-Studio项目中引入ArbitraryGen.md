@@ -24,9 +24,11 @@ allprojects {
 
 ### 在Module中使用ArbitraryGen
 
-首先，我们需要在module的build.gradle文件中apply arbitrarygen插件，再配置好ArbitraryGen的参数就可以正常使用ArbitraryGen来生成代码了
+首先，我们需要在module工程的build.gradle文件中通过`apply plugin: 'arbitrarygen'`声明使用ArbitraryGen插件，在配置ArbitraryGen相关参数就可以正常使用ArbitraryGen来生成代码了。
 
-首先，我们需要在module工程的build.gradle文件中通过`apply plugin: 'arbitrarygen'`声明使用ArbitraryGen插件，在配置ArbitraryGen相关参数就可以正常使用ArbitraryGen来生成代码了（可参考`ArbitraryGen/usage-chatter/gradle-script.gradle`文件或demo工程）
+
+参数配置示例（可参考`ArbitraryGen/usage-chatter/gradle-script.gradle`文件或demo工程）：
+
 ```
 apply plugin: 'arbitrarygen'
 android {
@@ -71,5 +73,3 @@ arbitraryGen {
 
 
 这里只简单例举一少部分配置，更多配置，请移步 [ArbitraryGen参数配置详解](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
-
-到此为止，我们已经把ArbitraryGen引入到你的Android Studio工程了，要了解更多使用请移步[wiki首页](https://github.com/AlbieLiang/ArbitraryGen/wiki)
