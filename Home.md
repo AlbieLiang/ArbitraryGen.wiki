@@ -21,6 +21,8 @@ AG目前对Java代码生成支持比较完善，AG目前可以在Android Studio�
 * [自定义ArbitraryGenProcessor](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ArbitraryGenProcessor)
 * [自定义ArbitraryGenEngine](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ArbitraryGenEngine)
 
+## 常规问题
+* [ArbitraryGen参数配置详解](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
 
 ## 联系
 
