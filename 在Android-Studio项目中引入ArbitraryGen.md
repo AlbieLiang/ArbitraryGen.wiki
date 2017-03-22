@@ -51,23 +51,23 @@ arbitraryGen {
     }
 }
 ```
-上述的配置指定了必填参数：
+##### 上述的配置指定了必填参数：
 
-**templateDir：**模板库的路径
+* templateDir：模板库的路径
 
-**srcDir：**数据源的路径
+* srcDir：数据源的路径
 
-**destDir：**生成代码的目标路径
+* destDir：生成代码的目标路径
 
-非必填参数：
+##### 非必填参数：
 
-**logger.path：**日志输出的文件路径
+* logger.path：日志输出的文件路径
 
-**logger.logToFile：**否需要输出文件
+* logger.logToFile：否需要输出文件
 
-**logger.debug：**是否处于debug状态，debug状态下会将log输出到控制台
+* logger.debug：是否处于debug状态，debug状态下会将log输出到控制台
 
-**logger.printTag：**是否输出TAG字段
+* logger.printTag：是否输出TAG字段
 
 
 这里只简单例举一少部分配置，更多配置，请移步 [ArbitraryGen参数配置详解](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
