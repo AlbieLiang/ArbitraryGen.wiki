@@ -1,6 +1,6 @@
-在Android Studio中配置ArbitraryGen是一件非常简单的事情，只需要按下面几个步骤就可以成功的将ArbitraryGen引入你的Android Studio项目里面了。下面我们将以AS里面的Android项目配置作为示例。
+在Android Studio中配置ArbitraryGen是一件非常简单的事情，只要完成下面几个步骤就可以成功将ArbitraryGen引入到你的Android Studio项目里面了。下面我们将以AS里面的Android项目配置作为示例。
 
-## 引入ArbitraryGen的Gradle插件
+#### 引入ArbitraryGen的Gradle插件
 
 在项目根目录下的build.gradle文件中配置，引入ArbitraryGen Gradle插件
 ```
@@ -19,7 +19,10 @@ allprojects {
     }
 }
 ```
+
 在项目中引入了ArbitraryGen的Gradle插件之后，就可以在项目的module中使用了
+
+#### 在Module中使用ArbitraryGen
 
 首先，我们需要在module的build.gradle文件中apply arbitrarygen插件，再配置好ArbitraryGen的参数就可以正常使用ArbitraryGen来生成代码了
 
@@ -51,15 +54,21 @@ arbitraryGen {
 上述的配置指定了必填参数：
 
 `templateDir`：模板库的路径
+
 `srcDir`：数据源的路径
+
 `destDir`：生成代码的目标路径
 
 非必填参数：
 
 `logger.path`：日志输出的文件路径
+
 `logger.logToFile`：否需要输出文件
+
 `logger.debug`：是否处于debug状态，debug状态下会将log输出到控制台
+
 `logger.printTag`：是否输出TAG字段
+
 
 这里只简单例举一少部分配置，更多配置，请移步 [ArbitraryGen参数配置详解](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
 
