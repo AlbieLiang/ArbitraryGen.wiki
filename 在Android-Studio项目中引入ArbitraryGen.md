@@ -61,9 +61,9 @@ arbitraryGen {
 
 非必填参数：
 
-`logger.path`：日志输出的文件路径
+**logger.path**：日志输出的文件路径
 
-`logger.logToFile`：否需要输出文件
+**logger.logToFile**：否需要输出文件
 
 `logger.debug`：是否处于debug状态，debug状态下会将log输出到控制台
 
