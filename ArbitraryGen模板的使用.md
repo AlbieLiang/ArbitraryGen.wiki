@@ -158,4 +158,4 @@ public class VDBInfoDelegate implements IDatabaseInfoDelegate {
 }
 ```
 
-更多模板示例，请移步[arbitrarygen-demo](https://github.com/AlbieLiang/ArbitraryGen/arbitrarygen-demo)
+更多模板示例，请移步[arbitrarygen-demo](https://github.com/AlbieLiang/ArbitraryGen/tree/master/arbitrarygen-demo)
