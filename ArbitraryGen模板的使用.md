@@ -1,6 +1,6 @@
 ArbitraryGen生成代码的模板主要分两种类型，一种是常规模板，另外一种是混合模板。下面我们分别讲下两种模板的特定和使用。
 
-ArbitraryGen的模板存放的目录由`templateDir`指定的，详细可以参考【[在Android Studio中引入ArbitraryGen](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E5%9C%A8Android-Studio%E9%A1%B9%E7%9B%AE%E4%B8%AD%E5%BC%95%E5%85%A5ArbitraryGen)】或【[在Eclipse中引入ArbitraryGen](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E5%9C%A8Eclipse%E9%A1%B9%E7%9B%AE%E4%B8%AD%E5%BC%95%E5%85%A5ArbitraryGen)】
+ArbitraryGen的模板存放的目录，由`templateDir`指定的，详细可以参考[在Android Studio中引入ArbitraryGen](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E5%9C%A8Android-Studio%E9%A1%B9%E7%9B%AE%E4%B8%AD%E5%BC%95%E5%85%A5ArbitraryGen)或[在Eclipse中引入ArbitraryGen](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E5%9C%A8Eclipse%E9%A1%B9%E7%9B%AE%E4%B8%AD%E5%BC%95%E5%85%A5ArbitraryGen)
 
 ### 普通模板
 
