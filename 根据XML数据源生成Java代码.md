@@ -60,7 +60,7 @@ XML文件中的根节点的package属性定义了这个文件中所有以及子�
 注：上述XML节点的属性值，如果是支持列表的（如import、interface等）都是通过“,”作为分隔符。
 
 
-#### 更具上面的规则生成的代码如下：
+#### 根据上面的规则生成的代码如下：
 
 ```
 package cc.suitalk.arbitrarygen.demo.xmlparser;
