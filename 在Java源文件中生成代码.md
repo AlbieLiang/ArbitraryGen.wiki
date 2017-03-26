@@ -282,7 +282,10 @@ public class VDBInfoDelegate_TestParseXmlAnnotation implements IDatabaseInfoDele
 }
 ```
 
-注意观察上面的Java代码，扫描规则文件中配置的扫描目录中可以有多个文件，但是只有被注解`@PsychicTask`标记过的类文件才会进入ArbitraryGen的下一流程，例子中的class中的注解`@ParseXmlRule(name = "vigorDefine", rule = "${project.projectDir}/ag-datasrc/tables.vigor-define")`指定了改文件作为混合模板的数据源来自于XML格式的`${project.projectDir}/ag-datasrc/tables.vigor-define`文件，有数据源文件解析得到的JSON数据（这里是JSONArray）将以`vigorDefine`作为别名，在该文件上线问中使用。
+注意观察上面的Java代码，扫描规则文件中配置的扫描目录中可以有多个文件，但是只有被注解`@PsychicTask`标记过的类文件才会被ArbitraryGen处理。
+
+例子中的class中的注解`@ParseXmlRule(name = "vigorDefine", rule = "${project.projectDir}/ag-datasrc/tables.vigor-define")`指定了该文件作为混合模板的数据源来自于XML格式的`${project.projectDir}/ag-datasrc/tables.vigor-define`文件，由数据源文件解析得到的JSON数据（这里是JSONArray）将以`vigorDefine`作为别名，在该文件上下文中使用。
+
 
 
 注：上述代码中`//@@@#AUTO-GEN-BEGIN#`与`//@@@#AUTO-GEN-END#`之间的代码是生成出来的代码。
