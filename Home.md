@@ -12,6 +12,8 @@ AG目前对Java代码生成支持比较完善，AG目前可以在Android Studio�
 * [根据XML数据源生成Java代码](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E6%A0%B9%E6%8D%AEXML%E6%95%B0%E6%8D%AE%E6%BA%90%E7%94%9F%E6%88%90Java%E4%BB%A3%E7%A0%81)
 * [根据代码模板生成Java代码](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E6%A0%B9%E6%8D%AE%E4%BB%A3%E7%A0%81%E6%A8%A1%E6%9D%BF%E7%94%9F%E6%88%90Java%E4%BB%A3%E7%A0%81)
 * [在Java源文件中生成代码](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E5%9C%A8Java%E6%BA%90%E6%96%87%E4%BB%B6%E4%B8%AD%E7%94%9F%E6%88%90%E4%BB%A3%E7%A0%81)
+* [ArbitraryGen扫描规则的使用](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E6%89%AB%E6%8F%8F%E8%A7%84%E5%88%99%E7%9A%84%E4%BD%BF%E7%94%A8)
+
 
 ## 扩展
 
