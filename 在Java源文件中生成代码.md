@@ -397,9 +397,11 @@ public class AGPsychicAnnotationTestCase {
 }
 ```
 
-对比一下，会发现主要有两个点：1、注解用的是`@ParseJavaRule`；2、注解中的rule字段中填的是一个包含通配符的路径。
+对比一下，会发现主要有两个不同点：1、注解用的是`@ParseJavaRule`；2、注解中的rule字段中填的是一个包含通配符的路径。
 
-通过ArbitraryGen解析出来的Java代码会被转换成JSON数据，在Java源码的混合模板上下文中就可以直接使用了。
+由注解`@ParseJavaRule`标记过的Java类，将通过ArbitraryGen解析出其rule字段中配置扫描出来的Java代码，并转换成JSON数据，这样在Java源码的混合模板上下文中就可以直接使用了。
+
+
 除`@ParseXmlRule`和`@ParseJavaRule`之外，还有一个支持JSON格式数据源的`@ParseJsonRule`，其使用方法与`@ParseJavaRule`相同。
 
 上面提到的三种ParseXxxRule，其实都可以由`@DependsOn`来代替，`@DependsOn`中多了一个字段processor用于指定改规则使用什么Processor来处理，上面`@ParseXmlRule`、`@ParseJavaRule`和`@ParseJsonRule`的processor分别是`parse-xml`、`parse-java`和`parse-json`。（[了解更多的Processor](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E7%9B%AE%E5%89%8D%E6%94%AF%E6%8C%81%E7%9A%84Processor%E5%92%8CEngine)）
