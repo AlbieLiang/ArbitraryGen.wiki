@@ -208,11 +208,7 @@ arbitraryGen {
 @Root ${project.rootDir}
 @Project ${project.name}
 @Src src/main/java
-#cc/suitalk/arbitrarygen/demo/psychic/*
-
-@Project-begin ${project.name}
 cc/suitalk/arbitrarygen/demo/vigordb/*
-@Project-end
 ```
 
 上述扫描文件将会扫出`${project.rootDir}/${project.name}/cc/suitalk/arbitrarygen/demo/vigordb/`目录下的所有文件。
@@ -284,9 +280,126 @@ public class VDBInfoDelegate_TestParseXmlAnnotation implements IDatabaseInfoDele
 
 注意观察上面的Java代码，扫描规则文件中配置的扫描目录中可以有多个文件，但是只有被注解`@PsychicTask`标记过的类文件才会被ArbitraryGen处理。
 
-例子中的class中的注解`@ParseXmlRule(name = "vigorDefine", rule = "${project.projectDir}/ag-datasrc/tables.vigor-define")`指定了该文件作为混合模板的数据源来自于XML格式的`${project.projectDir}/ag-datasrc/tables.vigor-define`文件，由数据源文件解析得到的JSON数据（这里是JSONArray）将以`vigorDefine`作为别名，在该文件上下文中使用。
+例子中的class中的注解`@ParseXmlRule(name = "vigorDefine", rule = "${project.projectDir}/ag-datasrc/tables.vigor-define")`指定了该文件作为混合模板的数据源来自于XML格式的`${project.projectDir}/ag-datasrc/tables.vigor-define`文件，由数据源文件解析得到的JSON数据（这里是JSONArray）将以`vigorDefine`作为别名，在该文件上下文（context）中使用。
 
 
 
 注：上述代码中`//@@@#AUTO-GEN-BEGIN#`与`//@@@#AUTO-GEN-END#`之间的代码是生成出来的代码。
 
+## 在源码中直接引入Java数据源
+
+在源代码中引入Java数据源，与在源代码中引入XML数据源是相同的流程，配置和扫描规则根据具体需要设置。
+
+### 扫描规则
+
+```
+@Author AlbieLiang
+@Date current
+@Root ${project.rootDir}
+@Project ${project.name}
+@Src src/main/java
+cc/suitalk/arbitrarygen/demo/psychic/*
+
+@Project-begin ${project.name}
+cc/suitalk/arbitrarygen/demo/vigordb/*
+@Project-end
+```
+
+### Java源代码
+
+```
+package cc.suitalk.arbitrarygen.demo.psychic;
+
+import java.util.HashMap;
+import java.util.Map;
+
+import cc.suitalk.arbitrarygen.demo.jsapi.base.BaseJsApiFunc;
+import cc.suitalk.arbitrarygen.extension.psychic.DependsOn;
+import cc.suitalk.arbitrarygen.extension.psychic.ParseJavaRule;
+import cc.suitalk.arbitrarygen.extension.psychic.PsychicTask;
+
+/**
+ * Created by AlbieLiang on 2016/12/2.
+ */
+@ParseJavaRule(name = "JsApiList", rule = "${project.projectDir}/src/main/java/cc/suitalk/arbitrarygen/demo/jsapi/*")
+@PsychicTask
+public class AGPsychicAnnotationTestCase {
+
+    private final Map<String, BaseJsApiFunc> mJsApiFunc = new HashMap<>();
+
+    public void initialize() {
+        BaseJsApiFunc jsApiFunc = null;
+        /*@@@#SCRIPT-BEGIN#
+        // TaskInfo
+        //
+        // name : <%=_name%>
+        // processor : <%=_processor%>
+        <% var jsApiFuncArray = context.JsApiList;
+        if (jsApiFuncArray && jsApiFuncArray.length > 0) {
+            for (var i = 0; i < jsApiFuncArray.length; i++) {
+                var fileObj = jsApiFuncArray[i];
+                var _class = null;
+                if (!fileObj || !fileObj._class || fileObj._class.length == 0) {
+                    continue;
+                }
+                if (!(_class = fileObj._class[0]) || !_class._annotation || !_class._annotation.JsApiFunc) {
+                    continue;
+                }
+                var jfAnn = _class._annotation.JsApiFunc;
+                var syncAnn = _class._annotation.Sync;
+                %>
+        // AG. gen JsApiFunc : <%=_class._name%>
+        jsApiFunc = new <%=fileObj._package%>.<%=_class._name%>();
+        jsApiFunc.setId(<%=jfAnn.id%>);
+        jsApiFunc.setName("<%=jfAnn.name%>");
+        mJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+            <%}
+        } %>
+        #SCRIPT-END#@@@*///@@@#AUTO-GEN-BEGIN#
+        // TaskInfo
+        //
+        // name : AGPsychicTask_AGPsychicAnnotationTestCase
+        // processor : hybrid-template-processor
+        
+        // AG. gen JsApiFunc : JsApiFunc_A
+        jsApiFunc = new cc.suitalk.arbitrarygen.demo.jsapi.JsApiFunc_A();
+        jsApiFunc.setId(0);
+        jsApiFunc.setName("A");
+        mJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+            
+        // AG. gen JsApiFunc : JsApiFunc_B
+        jsApiFunc = new cc.suitalk.arbitrarygen.demo.jsapi.JsApiFunc_B();
+        jsApiFunc.setId(1);
+        jsApiFunc.setName("B");
+        mJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+            
+        // AG. gen JsApiFunc : JsApiFunc_C
+        jsApiFunc = new cc.suitalk.arbitrarygen.demo.jsapi.JsApiFunc_C();
+        jsApiFunc.setId(2);
+        jsApiFunc.setName("C");
+        mJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+            
+        // AG. gen JsApiFunc : JsApiFunc_D
+        jsApiFunc = new cc.suitalk.arbitrarygen.demo.jsapi.JsApiFunc_D();
+        jsApiFunc.setId(3);
+        jsApiFunc.setName("D");
+        mJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+            
+        // AG. gen JsApiFunc : JsApiFunc_E
+        jsApiFunc = new cc.suitalk.arbitrarygen.demo.jsapi.recursion.JsApiFunc_E();
+        jsApiFunc.setId(4);
+        jsApiFunc.setName("E");
+        mJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+            
+        
+        //@@@#AUTO-GEN-END#
+    }
+}
+```
+
+对比一下，会发现主要有两个点：1、注解用的是`@ParseJavaRule`；2、注解中的rule字段中填的是一个包含通配符的路径。
+
+通过ArbitraryGen解析出来的Java代码会被转换成JSON数据，在Java源码的混合模板上下文中就可以直接使用了。
+除`@ParseXmlRule`和`@ParseJavaRule`之外，还有一个支持JSON格式数据源的`@ParseJsonRule`，其使用方法与`@ParseJavaRule`相同。
+
+上面提到的三种ParseXxxRule，其实都可以由`@DependsOn`来代替，`@DependsOn`中多了一个字段processor用于指定改规则使用什么Processor来处理，上面`@ParseXmlRule`、`@ParseJavaRule`和`@ParseJsonRule`的processor分别是`parse-xml`、`parse-java`和`parse-json`。（[了解更多的Processor](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E7%9B%AE%E5%89%8D%E6%94%AF%E6%8C%81%E7%9A%84Processor%E5%92%8CEngine)）
