@@ -4,7 +4,7 @@
 
 这种场景与[根据代码模板生成Java代码](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E6%A0%B9%E6%8D%AE%E4%BB%A3%E7%A0%81%E6%A8%A1%E6%9D%BF%E7%94%9F%E6%88%90Java%E4%BB%A3%E7%A0%81)的使用相似，区别只在于`delegate`不同，这里用的是混合模板，所以delegate指定的是一个Java源代码文件。
 
-### 下面我们来看一下示例：
+下面我们来看一下示例：
 
 #### 配置
 
