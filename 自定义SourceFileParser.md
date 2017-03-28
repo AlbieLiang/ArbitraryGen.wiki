@@ -1,8 +1,5 @@
-首先我们先简单讲下SourceFileParser到底是什么，接下来将如何扩展。
 
-
-扩展demo工程是[arbitrarygen-demo-externalwrapper](https://github.com/AlbieLiang/ArbitraryGen/tree/master/arbitrarygen-demo-externalwrapper)，下面的代码都可以在这里面找到。
-
+本文中使用的示例demo工程是[arbitrarygen-demo-externalwrapper](https://github.com/AlbieLiang/ArbitraryGen/tree/master/arbitrarygen-demo-externalwrapper)，下面的所有代码都可以在里面找到。
 
 ### SourceFileParser是什么？
 
