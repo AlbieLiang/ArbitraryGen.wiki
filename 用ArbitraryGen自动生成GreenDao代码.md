@@ -1,0 +1,1 @@
+用ArbitraryGen自动生成GreenDao代码
