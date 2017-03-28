@@ -89,10 +89,11 @@ arbitraryGen {
 下面我们一一列出每个参数的意义：
 
 #### 必要参数（必填）：
-||~    字段    ||~   描述   ||~ 数据类型||
-|| templateDir || 模板目录 || String||
-|| srcDir || 数据源目录 || String||
-|| destDir || 存放生成代码的目标目录 || String||
+|    字段    |   描述    | 数据类型 |
+|  --------  |  ------  |  -----  |
+| templateDir | 模板目录 | String |
+| srcDir | 数据源目录 | String |
+| destDir | 存放生成代码的目标目录 | String |
 
 日志输出参数：
 || logger.debug || 是否debug模式，debug模式将输出log到控制台 || Boolean||
