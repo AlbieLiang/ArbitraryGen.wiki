@@ -1,7 +1,7 @@
 #### 在Android Studio或Gradle环境下，有如下环境变量可使用：
 
 | 变量名 | 含义 | 数据类型 |
-| :---: | :---: | :---: |
+| :---: | ----- | :---: |
 | buildDir | project构建目录 | String |
 | project.name | 当前project名字 | String |
 | project.projectDir | 当前project目录 | String |
