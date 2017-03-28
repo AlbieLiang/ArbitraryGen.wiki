@@ -1,4 +1,3 @@
-# ArbitraryGen
 
 ## 关于
 ArbitraryGen（简称AG）是一个用于快速生成代码的工具。AG提供了丰富的扩展接口，可以满足各种场景的代码生成需求。
