@@ -17,7 +17,7 @@ AG目前对Java代码生成支持比较完善，AG目前可以在Android Studio�
 
 ## 扩展
 
-* [自定义数据源格式Parser和Converter](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%95%B0%E6%8D%AE%E6%BA%90%E6%A0%BC%E5%BC%8FParser%E5%92%8CConverter)
+* [自定义CustomizeParser和CustomizeConverter](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%95%B0%E6%8D%AE%E6%BA%90%E6%A0%BC%E5%BC%8FParser%E5%92%8CConverter)
 * [自定义TemplateWrapper](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89TemplateWrapper)
 * [自定义AGAnnotationProcessor](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89AGAnnotationProcessor)
 * [自定义ArbitraryGenProcessor](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ArbitraryGenProcessor)
@@ -29,6 +29,9 @@ AG目前对Java代码生成支持比较完善，AG目前可以在Android Studio�
 * [ArbitraryGen目前支持的Processor和Engine](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E7%9B%AE%E5%89%8D%E6%94%AF%E6%8C%81%E7%9A%84Processor%E5%92%8CEngine)
 * [ArbitraryGen中都有哪些环境变量](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E4%B8%AD%E9%83%BD%E6%9C%89%E5%93%AA%E4%BA%9B%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
 
+## 应用实例
+
+* [用ArbitraryGen自动生成GreenDao代码](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E7%94%A8ArbitraryGen%E8%87%AA%E5%8A%A8%E7%94%9F%E6%88%90GreenDao%E4%BB%A3%E7%A0%81)
 
 
 ## 联系
