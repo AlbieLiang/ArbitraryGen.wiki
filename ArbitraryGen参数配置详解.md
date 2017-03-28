@@ -95,53 +95,49 @@ arbitraryGen {
 | __srcDir__ | 数据源目录 | String |
 | __destDir__ | 存放生成代码的目标目录 | String |
 
-
 #### 日志输出参数：
-
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
-| logger.debug | 是否debug模式，debug模式将输出log到控制台 | Boolean |
-| logger.toFile | 是否将log输出到文件中 | Boolean |
-| logger.printTag | 是否打印TAG | Boolean |
-| logger.path | log文件路径 | String |
-
+| __logger.debug__ | 是否debug模式，debug模式将输出log到控制台 | Boolean |
+| __logger.toFile__ | 是否将log输出到文件中 | Boolean |
+| __logger.printTag__ | 是否打印TAG | Boolean |
+| __logger.path__ | log文件路径 | String |
 
 #### 统计日志参数：
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
-| statistic.toFile | 是否将log输出到文件中 | Boolean |
-| statistic.path | 统计数据文件路径 | String |
+| __statistic.toFile__ | 是否将log输出到文件中 | Boolean |
+| __statistic.path__ | 统计数据文件路径 | String |
 
-
-基本功能参数：
+#### 基本功能参数：
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
-| general.enable | 是否开启AG基本生成代码能力 | Boolean |
-| general.format | 基本代码生成模块处理的文件后缀 | String Array |
-| general.parser | 自定义的数据源解析器 | Object |
-| general.parser.jar | 自定义的数据源解析处理器，引入的外部扩展jar包 | String Array |
-| general.parser.tClass | 自定义的数据源解析处理器，需要动态加载的目标Class | String Array |
-| general.extension | 自定义扩展，包括CustomizeParser、CustomizeConverter和TemplateWrapper | Object |
-| general.extension.jar | 自定义扩展，引入的外部扩展jar包 | String Array |
-| general.extension.tClass | 自定义扩展，需要动态加载的目标Class | String Array |
+| __general.enable__ | 是否开启AG基本生成代码能力 | Boolean |
+| __general.format__ | 基本代码生成模块处理的文件后缀 | String Array |
+| __general.parser__ | 自定义的数据源解析器 | Object |
+| __general.parser.jar__ | 自定义的数据源解析处理器，引入的外部扩展jar包 | String Array |
+| __general.parser.tClass__ | 自定义的数据源解析处理器，需要动态加载的目标Class | String Array |
+| __general.extension__ | 自定义扩展，包括CustomizeParser、CustomizeConverter和TemplateWrapper | Object |
+| __general.extension.jar__ | 自定义扩展，引入的外部扩展jar包 | String Array |
+| __general.extension.tClass__ | 自定义扩展，需要动态加载的目标Class | String Array |
 
-脚本引擎参数：
+#### 脚本引擎参数：
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
-| scriptEngine.enable | 是否开启脚本引擎 | Boolean |
-| scriptEngine.format | 脚本引擎能处理的文件后缀 | String Array |
+| __scriptEngine.enable__ | 是否开启脚本引擎 | Boolean |
+| __scriptEngine.format__ | 脚本引擎能处理的文件后缀 | String Array |
 
-Java代码解析引擎参数：
+#### Java代码解析引擎参数：
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
-| javaCodeEngine.enable | 是否开启Java代码解析引擎 | Boolean |
-| javaCodeEngine.ruleFile | 引擎处理的Java文件集的扫描规则文件 | String |
-| javaCodeEngine.extension | 自定扩展，包括TypeDefineWrapper和AGAnnotationProcessor | Object |
-| javaCodeEngine.extension | 自定扩展，引入的外部扩展jar包 | String Array |
-| javaCodeEngine.extension | 自定扩展，需要动态加载的目标Class | String Array |
+| __javaCodeEngine.enable__ | 是否开启Java代码解析引擎 | Boolean |
+| __javaCodeEngine.ruleFile__ | 引擎处理的Java文件集的扫描规则文件 | String |
+| __javaCodeEngine.extension__ | 自定扩展，包括TypeDefineWrapper和AGAnnotationProcessor | Object |
+| __javaCodeEngine.extension__ | 自定扩展，引入的外部扩展jar包 | String Array |
+| __javaCodeEngine.extension__ | 自定扩展，需要动态加载的目标Class | String Array |
 
-自定义扩展Engine和Processor参数：
+#### 自定义扩展Engine和Processor参数：
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
-| engine.extension | 自定义扩展引擎，其中可配置引入的外部jar文件和目标Class | Object |
-| processor.extension | 自定义扩展Processor，其中可配置引入的外部jar文件和目标Class | Object |
+| __engine.extension__ | 自定义扩展引擎，其中可配置引入的外部jar文件和目标Class | Object |
+| __processor.extension__ | 自定义扩展Processor，其中可配置引入的外部jar文件和目标Class | Object |
