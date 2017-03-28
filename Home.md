@@ -17,6 +17,7 @@ AG目前对Java代码生成支持比较完善，AG目前可以在Android Studio�
 
 ## 扩展
 
+* [自定义SourceFileParser](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89SourceFileParser)
 * [自定义CustomizeParser和CustomizeConverter](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89CustomizeParser%E5%92%8CCustomizeConverter)
 * [自定义TemplateWrapper](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89TemplateWrapper)
 * [自定义AGAnnotationProcessor](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89AGAnnotationProcessor)
