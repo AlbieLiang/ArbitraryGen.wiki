@@ -98,10 +98,10 @@ arbitraryGen {
 日志输出参数：
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
-| logger.debug | 是否debug模式，debug模式将输出log到控制台 | Boolean|
-| logger.toFile | 是否将log输出到文件中 | Boolean|
-| logger.printTag | 是否打印TAG | Boolean|
-| logger.path | log文件路径 | String|
+| logger.debug | 是否debug模式，debug模式将输出log到控制台 | Boolean |
+| logger.toFile | 是否将log输出到文件中 | Boolean |
+| logger.printTag | 是否打印TAG | Boolean |
+| logger.path | log文件路径 | String |
 
 统计日志参数：
 |     字段     |    描述     |  数据类型  |
