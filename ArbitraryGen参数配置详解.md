@@ -91,12 +91,12 @@ arbitraryGen {
 #### 必要参数（必填）：
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
-| templateDir | 模板目录 | String |
-| srcDir | 数据源目录 | String |
-| destDir | 存放生成代码的目标目录 | String |
+| __templateDir__ | 模板目录 | String |
+| __srcDir__ | 数据源目录 | String |
+| __destDir__ | 存放生成代码的目标目录 | String |
 
 
-日志输出参数：
+#### 日志输出参数：
 
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
@@ -105,11 +105,13 @@ arbitraryGen {
 | logger.printTag | 是否打印TAG | Boolean |
 | logger.path | log文件路径 | String |
 
-统计日志参数：
+
+#### 统计日志参数：
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
 | statistic.toFile | 是否将log输出到文件中 | Boolean |
 | statistic.path | 统计数据文件路径 | String |
+
 
 基本功能参数：
 |     字段     |    描述     |  数据类型  |
