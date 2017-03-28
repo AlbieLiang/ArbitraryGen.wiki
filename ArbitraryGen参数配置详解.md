@@ -95,7 +95,9 @@ arbitraryGen {
 | srcDir | 数据源目录 | String |
 | destDir | 存放生成代码的目标目录 | String |
 
+
 日志输出参数：
+
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
 | logger.debug | 是否debug模式，debug模式将输出log到控制台 | Boolean |
