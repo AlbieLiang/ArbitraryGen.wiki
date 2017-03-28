@@ -72,15 +72,27 @@ cc/suitalk/arbitrarygen/demo/MainActivity.java
 配置中的各字段及意义：
 
 @Author ：作者
+
 @Date ：时间日期
+
 @Root ：项目根目录
+
 @Project ：规则文件主project名
+
 @Src ：数据源目录
+
 @Src-dir ：扫描规则，扫描数据源目录下的@Src-dir配置的目录下所有的文件
+
 @Src-dir-recursion ：扫描规则，扫描数据源目录下的@Src-dir-recursion配置的目录下所有的文件及其子目录中的所有文件
+
 @Src-file ：扫描规则，扫描数据源目录下的@Src-file配置的文件
 
+
+
+
 @Project-begin ：规则文件子project起始符
+
 @Project-end ：规则文件子project结束符
+
 
 “#”是单行注释符，其它单行非空串都是一条规则（rule）。
