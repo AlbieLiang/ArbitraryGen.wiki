@@ -90,14 +90,14 @@ arbitraryGen {
 
 #### 必要参数（必填）：
 |     字段     |    描述     |  数据类型  |
-|  :--------:  |  :------:  |  :-----:  |
+|  :--------:  |  --------  |  :-----:  |
 | __templateDir__ | 模板目录 | String |
 | __srcDir__ | 数据源目录 | String |
 | __destDir__ | 存放生成代码的目标目录 | String |
 
 #### 日志输出参数：
 |     字段     |    描述     |  数据类型  |
-|  :--------:  |  :------:  |  :-----:  |
+|  :--------:  |  --------  |  :-----:  |
 | __logger.debug__ | 是否debug模式，debug模式将输出log到控制台 | Boolean |
 | __logger.toFile__ | 是否将log输出到文件中 | Boolean |
 | __logger.printTag__ | 是否打印TAG | Boolean |
@@ -105,13 +105,13 @@ arbitraryGen {
 
 #### 统计日志参数：
 |     字段     |    描述     |  数据类型  |
-|  :--------:  |  :------:  |  :-----:  |
+|  :--------:  |  --------  |  :-----:  |
 | __statistic.toFile__ | 是否将log输出到文件中 | Boolean |
 | __statistic.path__ | 统计数据文件路径 | String |
 
 #### 基本功能参数：
 |     字段     |    描述     |  数据类型  |
-|  :--------:  |  :------:  |  :-----:  |
+|  :--------:  |  --------  |  :-----:  |
 | __general.enable__ | 是否开启AG基本生成代码能力 | Boolean |
 | __general.format__ | 基本代码生成模块处理的文件后缀 | String Array |
 | __general.parser__ | 自定义的数据源解析器 | Object |
@@ -123,13 +123,13 @@ arbitraryGen {
 
 #### 脚本引擎参数：
 |     字段     |    描述     |  数据类型  |
-|  :--------:  |  :------:  |  :-----:  |
+|  :--------:  |  --------  |  :-----:  |
 | __scriptEngine.enable__ | 是否开启脚本引擎 | Boolean |
 | __scriptEngine.format__ | 脚本引擎能处理的文件后缀 | String Array |
 
 #### Java代码解析引擎参数：
 |     字段     |    描述     |  数据类型  |
-|  :--------:  |  :------:  |  :-----:  |
+|  :--------:  |  --------  |  :-----:  |
 | __javaCodeEngine.enable__ | 是否开启Java代码解析引擎 | Boolean |
 | __javaCodeEngine.ruleFile__ | 引擎处理的Java文件集的扫描规则文件 | String |
 | __javaCodeEngine.extension__ | 自定扩展，包括TypeDefineWrapper和AGAnnotationProcessor | Object |
@@ -138,6 +138,6 @@ arbitraryGen {
 
 #### 自定义扩展Engine和Processor参数：
 |     字段     |    描述     |  数据类型  |
-|  :--------:  |  :------:  |  :-----:  |
+|  :--------:  |  --------  |  :-----:  |
 | __engine.extension__ | [自定义扩展Engine](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ArbitraryGenEngine) | Object |
 | __processor.extension__ | [自定义扩展Processor](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ArbitraryGenProcessor) | Object |
