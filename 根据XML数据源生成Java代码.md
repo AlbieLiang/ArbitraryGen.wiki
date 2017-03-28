@@ -2,7 +2,7 @@
 
 下面我们先讲述下如何使用ArbitraryGen通过XML数据源生成Java代码。
 
-### ArbitraryGen参数配置
+## ArbitraryGen参数配置
 
 在ArbitraryGen的通用参数配置中配置XML格式文件的后缀名，如示例中配置了"xml","db","greendao", "event"四个后缀名。
 
@@ -20,7 +20,7 @@ arbitraryGen {
 ```
 ArbitraryGen将会扫描${project.projectDir.absolutePath}/ag-datasrc这个目录下，所有满足general.format中配置的后缀的文件，并交予ArbitraryGen的默认源数据Parser解析并由默认的Converter转换成Java代码。
 
-### 编辑XML文件
+## 编辑XML文件
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <RootNode package="cc.suitalk.arbitrarygen.demo.xmlparser">
@@ -46,7 +46,7 @@ ArbitraryGen将会扫描${project.projectDir.absolutePath}/ag-datasrc这个目�
 ```
 XML文件中的根节点的package属性定义了这个文件中所有以及子节点生成出来的Java类的package，每一个一级子节点都对应着独立的Java文件，一个Java类。
 
-#### 描述Java类的节点
+### 描述Java类的节点
 
 对于一个描述Java类相关信息的XML节点（如上示例中的一级节点），其属性包括`name`，`parent`，`interface`，`import`，`static`和`final`，这些都是和Java类（文件）中的各属性相对应的。（如果name属性没填，则使用节点名作为类名）
 
@@ -60,7 +60,7 @@ XML文件中的根节点的package属性定义了这个文件中所有以及子�
 注：上述XML节点的属性值，如果是支持列表的（如import、interface等）都是通过“,”作为分隔符。
 
 
-#### 根据上面的规则生成的代码如下：
+### 根据上面的规则生成的代码如下：
 
 ```
 package cc.suitalk.arbitrarygen.demo.xmlparser;
