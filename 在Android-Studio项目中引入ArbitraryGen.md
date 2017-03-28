@@ -47,7 +47,7 @@ arbitraryGen {
 
     logger {
         debug true
-        logToFile true
+        toFile true
         printTag true
         path "$buildDir/outputs/logs/ag.log"
     }
@@ -65,7 +65,7 @@ arbitraryGen {
 
 * logger.path：日志输出的文件路径
 
-* logger.logToFile：否需要输出文件
+* logger.toFile：否需要输出文件
 
 * logger.debug：是否处于debug状态，debug状态下会将log输出到控制台
 
