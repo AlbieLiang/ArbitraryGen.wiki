@@ -1,11 +1,11 @@
 
-本文中使用的示例demo工程是[arbitrarygen-demo-externalwrapper](https://github.com/AlbieLiang/ArbitraryGen/tree/master/arbitrarygen-demo-externalwrapper)，下面的所有代码都可以在里面找到。
+本文中使用的demo工程是[arbitrarygen-demo-externalwrapper](https://github.com/AlbieLiang/ArbitraryGen/tree/master/arbitrarygen-demo-externalwrapper)，下面的所有代码都可以在里面找到。
 
-### SourceFileParser是什么？
+## SourceFileParser是什么？
 
 SourceFileParser是基础功能模块引擎（DefaultAGEngine）中的一个可扩展接口，如果开发者想使用ArbitraryGen支持的数据格式以外的数据源，或需要对某些特殊的数据格式数据源进行定制处理，都可以扩展实现SourceFileParser，并在ArbitraryGen中配置，即可在运行时动态加载到ArbitraryGen中了。
 
-#### SourceFileParser接口定义如下：
+### SourceFileParser接口定义如下：
 ```
 package cc.suitalk.arbitrarygen.extension;
 
@@ -24,11 +24,11 @@ public interface SourceFileParser<InputType, ResultType> {
 
 其中boolean match(String suffix)方法用于决定该SourceFileParser实现是否支持suffix对应文件后缀的数据源，若该方法返回true，在ResultType parse(InputType args, File file)方法将被调用，这样自定义的SourceFileParser逻辑编被执行了。
 
-### 如何自定义扩展SourceFileParser实现？
+## 如何自定义扩展SourceFileParser实现？
 
 因为SourceFileParser接口是对外可扩展接口，所以我们需要引入ArbitraryGen的sdk，所以需要在module中添加arbitrarygen-sdk依赖
 
-#### 添加arbitrarygen-sdk依赖
+### 添加arbitrarygen-sdk依赖
 ```
 dependencies {
     compile fileTree(dir: 'libs', include: ['*.jar'])
@@ -36,7 +36,7 @@ dependencies {
 }
 ```
 
-#### 实现SourceFileParser接口
+### 实现SourceFileParser接口
 ```
 package cc.suitalk.tools.arbitrarygen.demo.greendao;
 
@@ -75,7 +75,7 @@ public class GreenDaoParser implements SourceFileParser<JSONObject, JSONObject> 
 
 实现了SourceFileParser接口，只需要把包含接口实现的代码编成jar包（arbitrarygen-demo-wrapper.jar），即可在需要使用这一扩展的项目中使用了。
 
-#### 配置使用扩展jar包
+### 配置使用扩展jar包
 ```
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
