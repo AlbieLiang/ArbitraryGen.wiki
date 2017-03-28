@@ -77,6 +77,7 @@ public class GreenDaoParser implements SourceFileParser<JSONObject, JSONObject> 
 
 ### 配置使用扩展jar包
 ```
+apply plugin: 'arbitrarygen'
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
     srcDir "${project.projectDir.absolutePath}/ag-datasrc"
