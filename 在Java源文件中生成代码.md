@@ -6,7 +6,7 @@
 
 下面我们来看一下示例：
 
-#### 配置
+### 配置
 
 这里我们只需要在module的build.gradle文件中开启脚本引擎即可
 ```
@@ -22,7 +22,7 @@ arbitraryGen {
 }
 ```
 
-#### 数据源
+### 数据源
 
 数据源格式是XML，文件后缀是`hybrids-define`，下面是`hybrids-delegate.hybrids-define`示例文件：
 
@@ -104,7 +104,7 @@ arbitraryGen {
 </hybrids-define>
 ```
 
-#### delegate混合模板
+### delegate混合模板
 
 混合模板，是在源码中直接生成想要代码逻辑，上述数据源文件中指定的delegate的混合模板文件`VDBInfoDelegate.java`文件内容如下：
 
