@@ -55,15 +55,15 @@ arbitraryGen {
 ```
 #### 上述的配置指定了必填参数：
 | 字段 | 含义 | 类型 |
-|---|---|:---:|
-| templateDir | 模板库的路径 |
-| srcDir | 数据源的路径 |
-| destDi | 生成代码的目标路径 |
+|---:|:---|:---:|
+| templateDir | 模板库的路径 | String |
+| srcDir | 数据源的路径 | String |
+| destDir | 生成代码的目标路径 | String |
 
 #### 非必填参数：
 
 | 字段 | 含义 | 类型 |
-|---|---|:---:|
+|---:|:---|:---:|
 | logger.path | 日志输出的文件路径 | String |
 | logger.toFile | 否需要输出文件 | Boolean |
 | logger.debug | 是否处于debug状态，debug状态下会将log输出到控制台 | Boolean |
