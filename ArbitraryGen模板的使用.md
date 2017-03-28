@@ -2,13 +2,13 @@ ArbitraryGen生成代码的模板主要分两种类型，一种是常规模板�
 
 ArbitraryGen的模板存放的目录，由`templateDir`指定的，详细可以参考[在Android Studio中引入ArbitraryGen](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E5%9C%A8Android-Studio%E9%A1%B9%E7%9B%AE%E4%B8%AD%E5%BC%95%E5%85%A5ArbitraryGen)或[在Eclipse中引入ArbitraryGen](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E5%9C%A8Eclipse%E9%A1%B9%E7%9B%AE%E4%B8%AD%E5%BC%95%E5%85%A5ArbitraryGen)
 
-### 普通模板
+## 普通模板
 
 普通模板，就是我们最常见的用于生成代码的模板，其流程是通过模板引擎将模板解析成可以运行的脚本，再将脚本和生成代码的源数据注入相应的脚本引擎，通过脚本引擎运行生成代码的脚本而得到想要的目标代码了。
 
 ArbitraryGen模板中使用的脚本语音是JavaScript，其脚本边界标签用的是`<% %>`，其实就是JSP标签，下面我们看下模板是怎么写的。
 
-#### 模板文件event.vigor-template：
+### 模板文件event.vigor-template：
 ```
 package <%=_package%>;
 
@@ -92,7 +92,7 @@ public final class <%=_name%> extends RxEvent {
 ```
 注：上述的`<% %>`是可以换行的
 
-### 混合模板
+## 混合模板
 
 混合模板，实际上是一种比较特殊的代码生成模板，之所以说它特殊，是因为它实际上是源代码文件，也就是说混合模板是一个可以被IDE所识别并能成功编译运行的源码文件。混合模板的出现是为了让程序框架设计变得简单且容易维护，后续我们再来一起感受它的好处。
 
@@ -100,7 +100,7 @@ public final class <%=_name%> extends RxEvent {
 
 下面我们看下混合模板是怎么写的
 
-#### 混合模板VDBInfoDelegate.java文件
+### 混合模板VDBInfoDelegate.java文件
 ```
 package cc.suitalk.arbitrarygen.demo.vigordb;
 
