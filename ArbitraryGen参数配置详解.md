@@ -139,5 +139,5 @@ arbitraryGen {
 #### 自定义扩展Engine和Processor参数：
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  :------:  |  :-----:  |
-| __engine.extension__ | [自定义扩展引擎](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ArbitraryGenEngine) | Object |
+| __engine.extension__ | [自定义扩展Engine](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ArbitraryGenEngine) | Object |
 | __processor.extension__ | [自定义扩展Processor](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89ArbitraryGenProcessor) | Object |
