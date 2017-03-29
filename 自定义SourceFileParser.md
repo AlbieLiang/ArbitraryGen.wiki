@@ -1,5 +1,4 @@
-
-【本文中使用的demo工程是[arbitrarygen-demo-externalwrapper](https://github.com/AlbieLiang/ArbitraryGen/tree/master/arbitrarygen-demo-externalwrapper)，下面的所有代码都可以在里面找到。】
+【本文中所使用的示例代码均来自demo工程[arbitrarygen-demo-externalwrapper](https://github.com/AlbieLiang/ArbitraryGen/tree/master/arbitrarygen-demo-externalwrapper)】
 
 ## SourceFileParser是什么？
 
