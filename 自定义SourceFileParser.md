@@ -31,7 +31,7 @@ public interface SourceFileParser<InputType, ResultType> {
 ```
 dependencies {
     compile fileTree(dir: 'libs', include: ['*.jar'])
-    compile 'cc.suitalk.tools:arbitrarygen-sdk:2.0.5'
+    compile 'cc.suitalk.tools:arbitrarygen-sdk:+'
 }
 ```
 
