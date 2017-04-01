@@ -27,6 +27,7 @@
 * [ArbitraryGen目前支持的Processor和Engine](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E7%9B%AE%E5%89%8D%E6%94%AF%E6%8C%81%E7%9A%84Processor%E5%92%8CEngine)
 * [ArbitraryGen中都有哪些环境变量](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E4%B8%AD%E9%83%BD%E6%9C%89%E5%93%AA%E4%BA%9B%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
 
+* [如何排查问题](https://github.com/AlbieLiang/ArbitraryGen/wiki/%E5%A6%82%E4%BD%95%E6%8E%92%E6%9F%A5%E9%97%AE%E9%A2%98)
 
 ### 应用实例
 
