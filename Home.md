@@ -41,7 +41,7 @@ AG目前对Java代码生成支持比较完善，AG目前可以在Android Studio�
 
 ## 联系
 
-微信: albieliang
+微信: AlbieLeung
 
 QQ : 857339794
 
