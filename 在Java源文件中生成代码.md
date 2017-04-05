@@ -405,3 +405,155 @@ public class AGPsychicAnnotationTestCase {
 除`@ParseXmlRule`和`@ParseJavaRule`之外，还有一个支持JSON格式数据源的`@ParseJsonRule`，其使用方法与`@ParseJavaRule`相同。
 
 上面提到的三种ParseXxxRule，其实都可以由`@DependsOn`来代替，`@DependsOn`中多了一个字段processor用于指定改规则使用什么Processor来处理，上面`@ParseXmlRule`、`@ParseJavaRule`和`@ParseJsonRule`的processor分别是`parse-xml`、`parse-java`和`parse-json`。（[了解更多的Processor](https://github.com/AlbieLiang/ArbitraryGen/wiki/ArbitraryGen%E7%9B%AE%E5%89%8D%E6%94%AF%E6%8C%81%E7%9A%84Processor%E5%92%8CEngine)）
+
+如果你不想通Annotation的方式配置来配置某个Java文件的数据源，下面你可以通过XML文件来达到相同的效果。
+
+## 通过XML配置Java文件数据源
+
+通过XML配置Java文件数据源与上面介绍的直接通过Annotation的方式的唯一区别就是引入数据源的配置方式，在这里只讲他们的不同点。
+
+### XML格式的Task配置
+
+该配置的约定后缀名是`psychic-define`，格式是XML，每一个代码生成task相关信息都由一个一级节点`<PsychicTask></PsychicTask>`所配置
+
+#### psychic-tasks.psychic-define文件
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<PsychicDefine tag="PsychicTask">
+
+	<PsychicTask name="AGPsychicTask_TemplateProcessor" processor="hybrid-template-processor">
+		<template>${project.projectDir}/src/main/java/cc/suitalk/arbitrarygen/demo/psychic/JsApiFrameworkCore.java</template>
+		<dependsOn name="JsApiList" type="input" processor="parse-java">
+            <ruleFile>${project.projectDir}/ag-datasrc/jsapi-demo-project.rule</ruleFile>
+			<rule>${project.projectDir}/src/main/java/cc/suitalk/arbitrarygen/demo/jsapi/recursion/*</rule>
+		</dependsOn>
+		<resultTo processor="statistic">
+            <toFile>${project.projectDir}/build/outputs/logs/ag-statistic.log</toFile>
+		</resultTo>
+	</PsychicTask>
+</PsychicDefine>
+```
+
+`<PsychicTask/>`中需要制定name和processor属性，并通过`<template></template>`节点制定接受数据源的模板文件，通过`<dependsOn></dependsOn>`节点指定依赖的Processor（可以存在多个依赖），`<dependsOn></dependsOn>`中的子节点参数根据具体的processor来配置。
+
+示例中出现的`<resultTo>`节点是用于接收改PsychicTask处理之后返回的结果的接收处理的Processor，该功能不适用与《在Java源代码中生成代码》的场景，在后续继续完善再整理成文档。
+
+### 示例Java代码
+
+```
+package cc.suitalk.arbitrarygen.demo.psychic;
+
+import org.json.JSONObject;
+
+import java.util.HashMap;
+import java.util.Map;
+
+import cc.suitalk.arbitrarygen.demo.jsapi.base.BaseJsApiFunc;
+/*@@@#SCRIPT-BEGIN#
+// TaskInfo
+//
+// name : <%=_name%>
+// processor : <%=_processor%>
+// template : <%=template%>
+#SCRIPT-END#@@@*///@@@#AUTO-GEN-BEGIN#
+// TaskInfo
+//
+// name : AGPsychicTask_TemplateProcessor
+// processor : hybrid-template-processor
+// template : /Volumes/Development/git-repository/tools-repository/ArbitraryGen/arbitrarygen-demo/src/main/java/cc/suitalk/arbitrarygen/demo/psychic/JsApiFrameworkCore.java
+//@@@#AUTO-GEN-END#
+
+/**
+ * Created by AlbieLiang on 16/11/17.
+ */
+public class JsApiFrameworkCore {
+
+    private Map<String, BaseJsApiFunc> mASyncJsApiFunc;
+    private Map<String, BaseJsApiFunc> mSyncJsApiFunc;
+
+
+    public JsApiFrameworkCore() {
+        mASyncJsApiFunc = new HashMap<>();
+        mSyncJsApiFunc = new HashMap<>();
+    }
+
+    public void initialize() {
+        BaseJsApiFunc jsApiFunc = null;
+        /*@@@#SCRIPT-BEGIN#
+        <% var jsApiFuncArray = context.JsApiList;
+        if (jsApiFuncArray && jsApiFuncArray.length > 0) {
+            for (var i = 0; i < jsApiFuncArray.length; i++) {
+                var fileObj = jsApiFuncArray[i];
+                var _class = null;
+                if (!fileObj || !fileObj._class || fileObj._class.length == 0) {
+                    continue;
+                }
+                if (!(_class = fileObj._class[0]) || !_class._annotation || !_class._annotation.JsApiFunc) {
+                    continue;
+                }
+                var jfAnn = _class._annotation.JsApiFunc;var syncAnn = _class._annotation.Sync;
+                if (syncAnn) { %>
+        // AG. gen Sync JsApiFunc : <%=_class._name%>
+        jsApiFunc = new <%=fileObj._package%>.<%=_class._name%>();
+        jsApiFunc.setId(<%=jfAnn.id%>);
+        jsApiFunc.setName("<%=jfAnn.name%>");
+        mSyncJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+                <%} else {%>
+        // AG. gen ASync JsApiFunc : <%=_class._name%>
+        jsApiFunc = new <%=fileObj._package%>.<%=_class._name%>();
+        jsApiFunc.setId(<%=jfAnn.id%>);
+        jsApiFunc.setName("<%=jfAnn.name%>");
+        mASyncJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+                <%}
+            }
+        } %>
+        #SCRIPT-END#@@@*///@@@#AUTO-GEN-BEGIN#
+        
+        // AG. gen ASync JsApiFunc : JsApiFunc_A
+        jsApiFunc = new cc.suitalk.arbitrarygen.demo.jsapi.JsApiFunc_A();
+        jsApiFunc.setId(0);
+        jsApiFunc.setName("A");
+        mASyncJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+                
+        // AG. gen ASync JsApiFunc : JsApiFunc_B
+        jsApiFunc = new cc.suitalk.arbitrarygen.demo.jsapi.JsApiFunc_B();
+        jsApiFunc.setId(1);
+        jsApiFunc.setName("B");
+        mASyncJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+                
+        // AG. gen ASync JsApiFunc : JsApiFunc_C
+        jsApiFunc = new cc.suitalk.arbitrarygen.demo.jsapi.JsApiFunc_C();
+        jsApiFunc.setId(2);
+        jsApiFunc.setName("C");
+        mASyncJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+                
+        // AG. gen Sync JsApiFunc : JsApiFunc_D
+        jsApiFunc = new cc.suitalk.arbitrarygen.demo.jsapi.JsApiFunc_D();
+        jsApiFunc.setId(3);
+        jsApiFunc.setName("D");
+        mSyncJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+                
+        // AG. gen Sync JsApiFunc : JsApiFunc_E
+        jsApiFunc = new cc.suitalk.arbitrarygen.demo.jsapi.recursion.JsApiFunc_E();
+        jsApiFunc.setId(4);
+        jsApiFunc.setName("E");
+        mSyncJsApiFunc.put(jsApiFunc.getName(), jsApiFunc);
+                
+        
+        //@@@#AUTO-GEN-END#
+        
+    }
+
+    public void start() {
+        //
+    }
+
+    public boolean invokeJsApi(JSONObject args, int callbackId) {
+        //
+        return false;
+    }
+}
+```
+
+
+开发者可以参考上面流程自行实现定制代码生成能力。更多扩展能力请移步[wiki首页](https://github.com/AlbieLiang/ArbitraryGen/wiki#%E6%89%A9%E5%B1%95)
