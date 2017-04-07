@@ -103,7 +103,7 @@ arbitraryGen {
 
 仔细观察，会发现processor下有一个testProcessor节点，这里是因为我们在实现TestProcessor接口是getName()中返回的就是"testProcessor"，也就是说扩展的ArbitraryGenProcessor可以在processor节点下按照这个规则自定义自己的参数字段和数据。
 
-### 如何定制的Processor使用？
+### 如何使用定制的Processor？
 
 ArbitraryGenProcessor是一个功能的分装，并不会像ArbitraryGenEngine那样会被自动执行，所以这里如果要在使用自定义的ArbitraryGenProcessor的话，需要仔细查阅一下ArbitraryGen中有哪些功能和场景中使用过ArbitraryGenProcessor，下面例举几个场景：
 
