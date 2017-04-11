@@ -1,6 +1,6 @@
 首先我们先看下ArbitraryGen里面都有哪些参数配置：
 
-```
+```gradle
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
     srcDir "${project.projectDir.absolutePath}/ag-datasrc"
