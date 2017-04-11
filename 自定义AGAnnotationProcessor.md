@@ -4,7 +4,7 @@ AGAnnotationProcessor接口是与APT中的中的javax.annotation.processing.Abst
 
 
 ## 添加arbitrarygen-sdk依赖
-```
+```gradle
 dependencies {
     compile fileTree(dir: 'libs', include: ['*.jar'])
     compile 'cc.suitalk.tools:arbitrarygen-sdk:+'
@@ -13,7 +13,7 @@ dependencies {
 
 ## 实现AGAnnotationProcessor接口
 
-```
+```java
 package cc.suitalk.tools.arbitrarygen.demo.processor;
 
 import net.sf.json.JSONObject;
@@ -130,7 +130,7 @@ public class TestAGAnnotationProcessor implements AGAnnotationProcessor {
 
 继承AbstractAGAnnotationProcessor可以让上面的代码变得更为简洁，代码如下：
 
-```
+```java
 package cc.suitalk.tools.arbitrarygen.demo.processor;
 
 import net.sf.json.JSONObject;
@@ -234,7 +234,7 @@ public class TestAbstractAGAnnotationProcessor extends AbstractAGAnnotationProce
 ## 在项目中使用扩展包
 
 ### 配置
-```
+```gradle
 apply plugin: 'arbitrarygen'
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
