@@ -16,7 +16,7 @@
 
 在配置ant builder前，我们需要编写ant编译脚本，我们可以到ArbitraryGen项目中拷贝`ArbitraryGen/usage-chatter/ant-script.xml`到Eclipse项目当中，根据具体情况配置ant脚本
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <project name="ArbitraryGenTask" default="ag" >
     
@@ -34,7 +34,7 @@
 
 下面贴上必要的参数配置：
 ### build-args.json文件内容
-```
+```json
 {
     templateDir : "${project.projectDir}/ag-libs/template-libs",
     srcDir : "${project.projectDir}/ag-datasrc",
@@ -49,7 +49,7 @@
 }
 ```
 ### build-env-args.json文件内容
-```
+```json
 {
     buildDir : "gen",
     project : {
