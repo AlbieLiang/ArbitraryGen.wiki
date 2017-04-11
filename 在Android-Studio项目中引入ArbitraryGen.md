@@ -3,7 +3,7 @@
 ## 引入ArbitraryGen的Gradle插件
 
 在项目根目录下的build.gradle文件中配置，引入ArbitraryGen Gradle插件
-```
+```gradle
 buildscript {
     repositories {
         jcenter()
@@ -29,7 +29,7 @@ allprojects {
 
 参数配置示例（可参考`ArbitraryGen/usage-chatter/gradle-script.gradle`文件或demo工程）：
 
-```
+```gradle
 apply plugin: 'arbitrarygen'
 android {
     sourceSets {
