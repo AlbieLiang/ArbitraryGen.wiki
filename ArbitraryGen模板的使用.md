@@ -9,7 +9,7 @@ ArbitraryGen的模板存放的目录，由`templateDir`指定的，详细可以�
 ArbitraryGen模板中使用的脚本语音是JavaScript，其脚本边界标签用的是`<% %>`，其实就是JSP标签，下面我们看下模板是怎么写的。
 
 ### 模板文件event.vigor-template：
-```
+```jsp
 package <%=_package%>;
 
 import cc.suitalk.event.rx.RxEvent;
@@ -101,7 +101,7 @@ public final class <%=_name%> extends RxEvent {
 下面我们看下混合模板是怎么写的
 
 ### 混合模板VDBInfoDelegate.java文件
-```
+```java
 package cc.suitalk.arbitrarygen.demo.vigordb;
 
 import cc.suitalk.sdk.db.base.IDatabaseEngine;
