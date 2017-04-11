@@ -4,7 +4,7 @@ ArbitraryGen总体框架设计是基于Processor（ArbitraryGenProcessor）的�
 
 
 ## 添加arbitrarygen-sdk依赖
-```
+```gradle
 dependencies {
     compile fileTree(dir: 'libs', include: ['*.jar'])
     compile 'cc.suitalk.tools:arbitrarygen-sdk:+'
@@ -13,7 +13,7 @@ dependencies {
 
 ## 实现ArbitraryGenProcessor接口
 
-```
+```java
 package cc.suitalk.tools.arbitrarygen.demo;
 
 import net.sf.json.JSONObject;
@@ -79,7 +79,7 @@ public class TestProcessor implements ArbitraryGenProcessor {
 
 ### 配置
 
-```
+```gradle
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
     srcDir "${project.projectDir.absolutePath}/ag-datasrc"
