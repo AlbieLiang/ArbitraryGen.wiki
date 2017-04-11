@@ -9,7 +9,7 @@
 ### 配置
 
 这里我们只需要在module的build.gradle文件中开启脚本引擎即可
-```
+```gradle
 apply plugin: 'arbitrarygen'
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
@@ -26,7 +26,7 @@ arbitraryGen {
 
 数据源格式是XML，文件后缀是`hybrids-define`，下面是`hybrids-delegate.hybrids-define`示例文件：
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <hybrids-define
 	package="cc.suitalk.arbitrarygen.demo.vigordb.table"
@@ -108,7 +108,7 @@ arbitraryGen {
 
 混合模板，是在源码中直接生成想要代码逻辑，上述数据源文件中指定的delegate的混合模板文件`VDBInfoDelegate.java`文件内容如下：
 
-```
+```java
 package cc.suitalk.arbitrarygen.demo.vigordb;
 
 import cc.suitalk.sdk.db.base.IDatabaseEngine;
@@ -178,7 +178,7 @@ public class VDBInfoDelegate implements IDatabaseInfoDelegate {
 
 
 这里不需要特殊的设置，只要设置好AG的必要参数即可，配置如下：
-```
+```gradle
 apply plugin: 'arbitrarygen'
 
 dependencies {
@@ -217,7 +217,7 @@ cc/suitalk/arbitrarygen/demo/vigordb/*
 
 ### Java源代码
 
-```
+```java
 package cc.suitalk.arbitrarygen.demo.vigordb;
 
 import cc.suitalk.arbitrarygen.extension.psychic.ParseXmlRule;
@@ -307,7 +307,7 @@ cc/suitalk/arbitrarygen/demo/vigordb/*
 
 ### Java源代码
 
-```
+```java
 package cc.suitalk.arbitrarygen.demo.psychic;
 
 import java.util.HashMap;
@@ -417,7 +417,7 @@ public class AGPsychicAnnotationTestCase {
 该配置的约定后缀名是`psychic-define`，格式是XML，每一个代码生成task相关信息都由一个一级节点`<PsychicTask></PsychicTask>`所配置
 
 #### psychic-tasks.psychic-define文件
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <PsychicDefine tag="PsychicTask">
 
@@ -440,7 +440,7 @@ public class AGPsychicAnnotationTestCase {
 
 ### 示例Java代码
 
-```
+```java
 package cc.suitalk.arbitrarygen.demo.psychic;
 
 import org.json.JSONObject;
