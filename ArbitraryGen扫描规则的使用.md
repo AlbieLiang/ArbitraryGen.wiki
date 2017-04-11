@@ -8,7 +8,7 @@ ArbitraryGen扫描规则包括两类：1、单条扫描规则；2、扫描规则
 
 全路径示例：
 
-```
+```annotation
 @ParseXmlRule(name = "vigorDefine", rule = "${project.projectDir}/ag-datasrc/tables.vigor-define")
 ```
 
