@@ -5,7 +5,7 @@
 SourceFileParser是基础功能模块引擎（DefaultAGEngine）中的一个可扩展接口，如果开发者想使用ArbitraryGen支持的数据格式以外的数据源，或需要对某些特殊的数据格式数据源进行定制处理，都可以扩展实现SourceFileParser，并在ArbitraryGen中配置，即可在运行时动态加载到ArbitraryGen中了。
 
 ### SourceFileParser接口定义如下：
-```
+```java
 package cc.suitalk.arbitrarygen.extension;
 
 import java.io.File;
@@ -28,7 +28,7 @@ public interface SourceFileParser<InputType, ResultType> {
 因为SourceFileParser接口是对外可扩展接口，所以我们需要引入ArbitraryGen的sdk，所以需要在module中添加arbitrarygen-sdk依赖
 
 ### 添加arbitrarygen-sdk依赖
-```
+```gradle
 dependencies {
     compile fileTree(dir: 'libs', include: ['*.jar'])
     compile 'cc.suitalk.tools:arbitrarygen-sdk:+'
@@ -36,7 +36,7 @@ dependencies {
 ```
 
 ### 实现SourceFileParser接口
-```
+```java
 package cc.suitalk.tools.arbitrarygen.demo.greendao;
 
 import net.sf.json.JSONObject;
@@ -75,7 +75,7 @@ public class GreenDaoParser implements SourceFileParser<JSONObject, JSONObject> 
 实现了SourceFileParser接口，只需要把包含接口实现的代码编成jar包（arbitrarygen-demo-wrapper.jar），即可在需要使用这一扩展的项目中使用了。
 
 ### 配置使用扩展jar包
-```
+```gradle
 apply plugin: 'arbitrarygen'
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
