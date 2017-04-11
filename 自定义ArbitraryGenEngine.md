@@ -3,7 +3,7 @@
 ArbitraryGenEngine继承自ArbitraryGenProcessor接口，其区别在于可以在ArbitraryGen启动时，自动被执行。
 
 ## 添加arbitrarygen-sdk依赖
-```
+```gradle
 dependencies {
     compile fileTree(dir: 'libs', include: ['*.jar'])
     compile 'cc.suitalk.tools:arbitrarygen-sdk:+'
@@ -12,7 +12,7 @@ dependencies {
 
 ## 实现ArbitraryGenEngine接口
 
-```
+```java
 package cc.suitalk.tools.arbitrarygen.demo;
 
 import net.sf.json.JSONObject;
@@ -79,7 +79,7 @@ public class TestEngine implements ArbitraryGenEngine {
 
 ### 配置
 
-```
+```gradle
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
     srcDir "${project.projectDir.absolutePath}/ag-datasrc"
