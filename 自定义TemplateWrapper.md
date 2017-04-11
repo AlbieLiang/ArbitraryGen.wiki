@@ -13,7 +13,7 @@ DefaultParser将代码生成的流程分成了三步：
 TemplateWrapper接口抽象出来是用于对RawTemplate和TypeDefineCodeBlock进行包装的，从而做到代码生成逻辑的定制。下面用示例的方式简要介绍下TemplateWrapper接口的扩展实现及使用。
 
 ## 添加arbitrarygen-sdk依赖
-```
+```gradle
 dependencies {
     compile fileTree(dir: 'libs', include: ['*.jar'])
     compile 'cc.suitalk.tools:arbitrarygen-sdk:+'
@@ -22,7 +22,7 @@ dependencies {
 
 ## 实现TemplateWrapper接口
 
-```
+```java
 package cc.suitalk.tools.arbitrarygen.demo;
 
 import java.util.List;
@@ -119,7 +119,7 @@ TemplateWrapper中有两个接口，其中`boolean doWrap(ContextInfo contextInf
 只需要将上面的TemplateWrapper接口实现类EventTemplateWrapper打包成jar文件即可，本示例使用的是[arbitrarygen-demo-externalwrapper](https://github.com/AlbieLiang/ArbitraryGen/tree/master/arbitrarygen-demo-externalwrapper)工程，编出来的包是ArbitraryGen/arbitrarygen-demo-wrapper.jar。
 
 ## 配置
-```
+```gradle
 apply plugin: 'arbitrarygen'
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
@@ -143,7 +143,7 @@ arbitraryGen {
 
 ## 添加events.event数据源文件
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Events package="cc.suitalk.arbitrarygen.demo.event">
     <event name="Default" >
@@ -154,7 +154,7 @@ arbitraryGen {
 
 接下来build一下就可以下面生成出来的代码了
 
-```
+```java
 package cc.suitalk.arbitrarygen.demo.event;
 
 import cc.suitalk.arbitrarygen.demo.event.IEvent;
