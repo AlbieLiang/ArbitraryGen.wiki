@@ -7,7 +7,7 @@ ArbitraryGen通过模板生成代码的大致的处理流程是：ArbitraryGen�
 
 根据上述的生成代码的基本流程，首先，我们需要配置数据源文件格式
 
-```
+```gradle
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
     srcDir "${project.projectDir.absolutePath}/ag-datasrc"
@@ -28,7 +28,7 @@ ArbitraryGen中默认支持的数据源是XML格式的文件，上面的配置�
 
 数据源示例文件内容：
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Events
     package="cc.suitalk.arbitrarygen.demo.e"
@@ -81,7 +81,7 @@ ArbitraryGen中默认支持的数据源是XML格式的文件，上面的配置�
 
 template-mapping.properties文件内容如下：
 
-```
+```properties
 # The relationship mapping for template and tag
 # 
 # Just read hybrids generate code engine to know more.
@@ -96,7 +96,7 @@ vigor-delegate=VDBInfoDelegate.vigor-template
 ## 模板
 
 event.vigor-template模板文件：
-```
+```jsp
 package <%=_package%>;
 
 import cc.suitalk.event.rx.RxEvent;
@@ -179,7 +179,7 @@ public final class <%=_name%> extends RxEvent {
 ```
 
 event-delegate.vigor-template模板文件：
-```
+```jsp
 package <%=_package%>;
 
 /**
@@ -209,7 +209,7 @@ public final class <%=_name%> {
 
 在ArbitraryGen中，delegate指定生成的文件我们称之为源数据文件的委派处理类，上述的示例中生成的委派处理类RxEventCollection.java只是一个示例，没有实质的代码逻辑，其生成的代码如下：
 
-```
+```java
 package cc.suitalk.arbitrarygen.demo.e;
 
 /**
@@ -239,7 +239,7 @@ public final class RxEventCollection {
 上述示例中数据源文件生成的“Event”类有4个，分别是：DefaultEvent.java、TestEvent.java、XmlThirdEvent.java和XmlFourthEvent.java，下面指贴上生成出来的XmlFourthEvent.java文件代码，其它的3个文件，可以在demo程序中查看
 
 XmlFourthEvent.java代码如下：
-```
+```java
 package cc.suitalk.arbitrarygen.demo.e;
 
 import cc.suitalk.event.rx.RxEvent;
