@@ -6,7 +6,7 @@
 
 在ArbitraryGen的通用参数配置中配置XML格式文件的后缀名，如示例中配置了"xml","db","greendao", "event"四个后缀名。
 
-```
+```gradle
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
     srcDir "${project.projectDir.absolutePath}/ag-datasrc"
@@ -21,7 +21,7 @@ arbitraryGen {
 ArbitraryGen将会扫描${project.projectDir.absolutePath}/ag-datasrc这个目录下，所有满足general.format中配置的后缀的文件，并交予ArbitraryGen的默认源数据Parser解析并由默认的Converter转换成Java代码。
 
 ## 编辑XML文件
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <RootNode package="cc.suitalk.arbitrarygen.demo.xmlparser">
 
@@ -62,7 +62,7 @@ XML文件中的根节点的package属性定义了这个文件中所有以及子�
 
 ### 根据上面的规则生成的代码如下：
 
-```
+```java
 package cc.suitalk.arbitrarygen.demo.xmlparser;
 
 import java.lang.String;
