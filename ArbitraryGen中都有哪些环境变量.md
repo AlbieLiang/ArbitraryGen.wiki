@@ -10,7 +10,7 @@
 
 #### 在Eclipse或ant编译环境下，可以自由配置环境变量，demo工程中配置如下：
 
-```
+```json
 {
     buildDir : "gen",
     project : {
