@@ -9,7 +9,7 @@ DefaultParser将代码生成的流程分成了三步：
 
 
 ## 添加arbitrarygen-sdk依赖
-```
+```gradle
 dependencies {
     compile fileTree(dir: 'libs', include: ['*.jar'])
     compile 'cc.suitalk.tools:arbitrarygen-sdk:+'
@@ -18,7 +18,7 @@ dependencies {
 
 ## 实现CustomizeParser接口
 
-```
+```java
 package cc.suitalk.tools.arbitrarygen.demo;
 
 import java.io.File;
@@ -57,7 +57,7 @@ public class ExternalTemplateParser  implements CustomizeParser {
 
 ## 实现CustomizeConverter接口
 
-```
+```java
 package cc.suitalk.tools.arbitrarygen.demo;
 
 import java.util.Map;
@@ -115,7 +115,7 @@ public class ExternalTemplateConverter implements CustomizeConverter {
 ## 在项目中使用扩展包
 
 ### 配置
-```
+```gradle
 apply plugin: 'arbitrarygen'
 arbitraryGen {
     templateDir "${project.rootDir.getAbsolutePath()}/ArbitraryGen/template-libs"
@@ -140,7 +140,7 @@ arbitraryGen {
 
 ### 添加external.ext数据源文件
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Externals package="cc.suitalk.arbitrarygen.demo.extension">
 
@@ -152,7 +152,7 @@ arbitraryGen {
 
 接下来只要build一下就可以下面生成出来的代码了
 
-```
+```java
 package cc.suitalk.arbitrarygen.demo.extension;
 
 public class ExternalDirectorExt extends Object {
