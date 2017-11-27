@@ -10,7 +10,7 @@ buildscript {
     }
     dependencies {
         classpath 'com.android.tools.build:gradle:2.2.2'
-        classpath 'cc.suitalk.tools:arbitrarygen-plugin:2.0.2'
+        classpath 'cc.suitalk.tools:arbitrarygen-plugin:2.0.7'
     }
 }
 allprojects {
