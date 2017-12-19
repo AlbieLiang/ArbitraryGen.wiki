@@ -44,6 +44,7 @@ arbitraryGen {
 
     javaCodeEngine {
         enable true
+        rule "${project.projectDir.absolutePath}/src/main/java/*.java"
         ruleFile "${project.projectDir.absolutePath}/ag-datasrc/parse-project.rule"
 
         // external jar and class of customize type-define wrapper or customize annotation processor
@@ -131,6 +132,7 @@ arbitraryGen {
 |     字段     |    描述     |  数据类型  |
 |  :--------:  |  --------  |  :-----:  |
 | __javaCodeEngine.enable__ | 是否开启Java代码解析引擎 | Boolean |
+| __javaCodeEngine.rule__ | 引擎处理的Java文件集的扫描规则 | String |
 | __javaCodeEngine.ruleFile__ | 引擎处理的Java文件集的扫描规则文件 | String |
 | __javaCodeEngine.extension__ | 自定扩展，包括TypeDefineWrapper和AGAnnotationProcessor | Object |
 | __javaCodeEngine.extension__ | 自定扩展，引入的外部扩展jar包 | String Array |
