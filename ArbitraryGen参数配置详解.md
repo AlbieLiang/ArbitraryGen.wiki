@@ -135,8 +135,8 @@ arbitraryGen {
 | __javaCodeEngine.rule__ | 引擎处理的Java文件集的扫描规则 | String |
 | __javaCodeEngine.ruleFile__ | 引擎处理的Java文件集的扫描规则文件 | String |
 | __javaCodeEngine.extension__ | 自定扩展，包括TypeDefineWrapper和AGAnnotationProcessor | Object |
-| __javaCodeEngine.extension__ | 自定扩展，引入的外部扩展jar包 | String Array |
-| __javaCodeEngine.extension__ | 自定扩展，需要动态加载的目标Class | String Array |
+| __javaCodeEngine.extension.jar__ | 自定扩展，引入的外部扩展jar包 | String Array |
+| __javaCodeEngine.extension.tClass__ | 自定扩展，需要动态加载的目标Class | String Array |
 
 ### 自定义扩展Engine和Processor参数：
 |     字段     |    描述     |  数据类型  |
